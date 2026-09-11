@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Fx2hcJyEEfGJGPoH9s0KCw" name="employee-file" dataPackage="_Fx4WoJyEEfGJGPoH9s0KCw" Server="Localhost 127.0.0.1" FilePath="/Users/madan/Desktop/files/employee.csv" Format="WINDOWS" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Fx4WoJyEEfGJGPoH9s0KCw" name="default" dataManager="_Fx2hcJyEEfGJGPoH9s0KCw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Fx4WoZyEEfGJGPoH9s0KCw" id="_pYuvwJyDEfGJGPoH9s0KCw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WopyEEfGJGPoH9s0KCw" label="employee_id" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4Wo5yEEfGJGPoH9s0KCw" label="first_name" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WpJyEEfGJGPoH9s0KCw" label="last_name" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WpZyEEfGJGPoH9s0KCw" label="department" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WppyEEfGJGPoH9s0KCw" label="designation" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4Wp5yEEfGJGPoH9s0KCw" label="salary" length="6" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WqJyEEfGJGPoH9s0KCw" label="bonus" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WqZyEEfGJGPoH9s0KCw" label="city" length="13" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WqpyEEfGJGPoH9s0KCw" label="state" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4Wq5yEEfGJGPoH9s0KCw" label="joining_date" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WrJyEEfGJGPoH9s0KCw" label="experience" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WrZyEEfGJGPoH9s0KCw" label="manager_id" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Fx4WrpyEEfGJGPoH9s0KCw" label="is_active" length="5" talendType="id_Boolean" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

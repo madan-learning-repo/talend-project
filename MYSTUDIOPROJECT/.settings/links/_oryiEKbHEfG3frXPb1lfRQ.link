@@ -1,0 +1,14 @@
+{
+  "itemId" : "_oryiEKbHEfG3frXPb1lfRQ",
+  "contextList" : [ {
+    "contextName" : "Dev",
+    "repoId" : "_zXW8AJ1HEfG2GMadBQXN1w",
+    "parameterList" : [ {
+      "id" : "_ngQ7YKbNEfG3frXPb1lfRQ",
+      "name" : "orcl_practice"
+    }, {
+      "id" : "_zXoo0Z1HEfG2GMadBQXN1w",
+      "name" : "orcl_talend"
+    } ]
+  } ]
+}

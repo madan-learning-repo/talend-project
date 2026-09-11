@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_T9eO0JzVEfGvkZKna59G7g" name="Orcl-Talend" id="_H26iIJzUEfGvkZKna59G7g" label="Orcl-Talend" dataPackage="_T-SuMJzVEfGvkZKna59G7g" DatabaseType="Oracle with service name" DriverClass="oracle.jdbc.OracleDriver" URL="jdbc:oracle:thin:@(description=(address=(protocol=tcp)(host=)(port=1521))(connect_data=(service_name=orclpdb1)))" dbVersionString="ORACLE_18" Port="1521" Username="talend_db" Password="enc:system.encryption.key.v1:Y9FnqRW5uouPHG9ECLqVSuLwYhbeVTIJjMWbgwrgaFaY0A==" ServerName="" DatasourceName="" FileFieldName="" SID="orclpdb1" SqlSynthax="" StringQuote="" NullChar="" DbmsId="oracle_id" ProductId="ORACLE" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="TALEND_DB" supportNLS="false">
+    <taggedValue xmi:id="_T9fc8JzVEfGvkZKna59G7g" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_T9rqMJzVEfGvkZKna59G7g" tag="package filter" value=""/>
+    <taggedValue xmi:id="_T9vUkJzVEfGvkZKna59G7g" tag="Status" value=""/>
+    <taggedValue xmi:id="_T9vUkZzVEfGvkZKna59G7g" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_T9vUkpzVEfGvkZKna59G7g" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_T9vUk5zVEfGvkZKna59G7g" tag="Description" value=""/>
+    <taggedValue xmi:id="_T9vUlJzVEfGvkZKna59G7g" tag="Author" value=""/>
+    <taggedValue xmi:id="_T9vUlZzVEfGvkZKna59G7g" tag="otherParameter"/>
+    <taggedValue xmi:id="_T-CPgJzVEfGvkZKna59G7g" tag="DB ProductName" value="Oracle"/>
+    <taggedValue xmi:id="_T-CPgZzVEfGvkZKna59G7g" tag="DB ProductVersion" value="Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production&#xA;Version 19.19.0.0.0"/>
+    <taggedValue xmi:id="_T-CPgpzVEfGvkZKna59G7g" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_T9fc8ZzVEfGvkZKna59G7g" key="CONN_PARA_KEY_USERNAME" value="talend_db"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_T-SuMJzVEfGvkZKna59G7g" name="TALEND_DB" dataManager="_T9eO0JzVEfGvkZKna59G7g"/>
+</xmi:XMI>

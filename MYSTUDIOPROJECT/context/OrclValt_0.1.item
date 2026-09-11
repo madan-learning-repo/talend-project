@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_zXoo0J1HEfG2GMadBQXN1w" confirmationNeeded="false" hide="false" name="Dev">
+    <contextParameter xmi:id="_zXoo0Z1HEfG2GMadBQXN1w" comment="" name="orcl_talend" prompt="orcl_talend?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:Pr4hr89BYWBpA30MZWiK/orkHHG3mcz/OKzx1kD8zxg2yQ=="/>
+    <contextParameter xmi:id="_tQf2AJ1IEfG2GMadBQXN1w" comment="" name="orcl_localuser" prompt="orcl_localuser?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:F0hjc13JBqFfVEcAbXT9wtGLlc5819NrW2zsrQ1iBsPqX/1NUg=="/>
+    <contextParameter xmi:id="_ngQ7YKbNEfG3frXPb1lfRQ" comment="" name="orcl_practice" prompt="orcl_practice?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:EbE9KGlOrWw/7hO5OzWEcLyxWefaD5jt4UVhQStW/ZRvr2hnrwfn"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_zXoo051HEfG2GMadBQXN1w" confirmationNeeded="false" hide="false" name="STG">
+    <contextParameter xmi:id="_zXoo1J1HEfG2GMadBQXN1w" comment="" name="orcl_talend" prompt="orcl_talend?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:D3ztDO91K3e+wgg/zsEiTaAwtcBH9U7HXdNZnomHaOeRQw=="/>
+    <contextParameter xmi:id="_tQf2AZ1IEfG2GMadBQXN1w" comment="" name="orcl_localuser" prompt="orcl_localuser?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:KVgU50lsZscyJnn/j5wlXKg+3Z0UD+ASItb+du6V/cSWVn8o9A=="/>
+    <contextParameter xmi:id="_ngQ7YabNEfG3frXPb1lfRQ" comment="" name="orcl_practice" prompt="orcl_practice?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_zXoo1p1HEfG2GMadBQXN1w" confirmationNeeded="false" hide="false" name="UAT">
+    <contextParameter xmi:id="_zXoo151HEfG2GMadBQXN1w" comment="" name="orcl_talend" prompt="orcl_talend?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:UUbVWw1n8ik2MoNgVoxTBLlSasihqQVwkoVtautAioBpSw=="/>
+    <contextParameter xmi:id="_tQf2Ap1IEfG2GMadBQXN1w" comment="" name="orcl_localuser" prompt="orcl_localuser?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_ngQ7YqbNEfG3frXPb1lfRQ" comment="" name="orcl_practice" prompt="orcl_practice?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>

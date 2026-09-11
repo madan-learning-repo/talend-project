@@ -1,0 +1,25 @@
+{
+  "itemId" : "_rUhRcJ4MEfGpzc6FpSluAw",
+  "contextList" : [ {
+    "contextName" : "Dev",
+    "repoId" : "_zXW8AJ1HEfG2GMadBQXN1w",
+    "parameterList" : [ {
+      "id" : "_zXoo0Z1HEfG2GMadBQXN1w",
+      "name" : "orcl_talend"
+    } ]
+  }, {
+    "contextName" : "Development",
+    "repoId" : "_zXW8AJ1HEfG2GMadBQXN1w",
+    "parameterList" : [ {
+      "id" : "_zXoo0Z1HEfG2GMadBQXN1w",
+      "name" : "orcl_talend"
+    } ]
+  }, {
+    "contextName" : "UAT",
+    "repoId" : "_zXW8AJ1HEfG2GMadBQXN1w",
+    "parameterList" : [ {
+      "id" : "_zXoo151HEfG2GMadBQXN1w",
+      "name" : "orcl_talend"
+    } ]
+  } ]
+}
